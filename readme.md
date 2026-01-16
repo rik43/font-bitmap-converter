@@ -6,13 +6,28 @@ https://lvgl.io/tools/fontconverter
 	- Range: 0x00-0x44F
 	- Остальное по умолчанию
 
+Шрифт положить в fonts/{name}/source
+
+Далее использовать font_convert.php
+
+Выодной с-файл в fonts/{name}/
+
+
+## Конвертация Bitmap
+
+php image_convert.php img/pixil-frame-0.png
+
+выведет С код битмапа
 
 
 
 
 
 
-## Как сделать новый шрифт (старое из двух частей):
+
+## Depreceted
+
+## Как сделать шрифт из двух range частей (старое, не поддерживается):
 
 Файл шрифта конвертируется в утилите для lvgl а затем перегоняется через этот скрипт в нужный формат GFX Font
 https://lvgl.io/tools/fontconverter
